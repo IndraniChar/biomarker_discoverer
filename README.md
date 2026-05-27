@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🌐 **LIVE DEMO**
-### 👉 [https://indranichar.shinyapps.io/biomarker_discoverer/](https://indranichar.shinyapps.io/biomarker_discoverer/) 👈
+https://ls86l3-indranichar.shinyapps.io/biomarker_discoverer/
 
 > **No installation needed!** Click the link above to try the app in your browser.
 
